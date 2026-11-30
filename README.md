@@ -64,6 +64,6 @@
 
 [![Website](https://custom-icon-badges.demolab.com/badge/Website-0d1117?style=flat&logo=globe&logoColor=58a6ff)](https://deepratna-awale.dev) [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0d1117?style=flat&logo=linkedin-white&logoColor=fff)](https://linkedin.com/in/deepratna-awale) [![Discord](https://custom-icon-badges.demolab.com/badge/Discord-0d1117?style=flat&logo=discord&logoColor=5865F2)](https://discord.gg/xhe6TRbjVE) [![Instagram](https://custom-icon-badges.demolab.com/badge/Instagram-0d1117?style=flat&logo=instagram&logoColor=E4405F)](https://instagram.com/_think_deepr)
 
-[![GitHub Sponsors](https://img.shields.io/badge/GitHub%20Sponsors-EA4AAA?style=flat&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/deepratna-awale) [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=flat&logo=buy-me-a-coffee&logoColor=black)](https://awaledeep.wixsite.com/site/donate) [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=flat&logo=paypal&logoColor=white)](https://paypal.me/deepratnaawale)
+[![GitHub Sponsors](https://custom-icon-badges.demolab.com/badge/GitHub%20Sponsors-0d1117?style=flat&logo=githubsponsors&logoColor=EA4AAA)](https://github.com/sponsors/deepratna-awale) [![PayPal](https://custom-icon-badges.demolab.com/badge/PayPal-0d1117?style=flat&logo=paypal&logoColor=009CDE)](https://paypal.me/deepratnaawale)
 
 </div>
