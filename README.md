@@ -27,14 +27,14 @@
 
 ---
 
-# whoami
+#### whoami
 
 Sr. Software Engineer @Nasdaq.</br>
 Productionizing SOTA AI Agents to catch Fraud and Money Laundering.</br>
 Actively maintaining [Open Wallpaper Engine](https://github.com/deepratna-awale/open-wallpaper-engine-mac) and [Emotica](https://github.com/deepratna-awale/Emotica).</br>
 
 
-# Reach out to me
+#### Reach out to me
 
 <div align="center">
 
@@ -43,7 +43,7 @@ Actively maintaining [Open Wallpaper Engine](https://github.com/deepratna-awale/
 </div>
 
 
-# Skills
+#### Skills
 
 <div align="center">
 <table>
@@ -57,19 +57,19 @@ Actively maintaining [Open Wallpaper Engine](https://github.com/deepratna-awale/
 </div>
 
 
-# GitHub Stats
+#### GitHub Stats
 
 ![](https://github-readme-stats.vercel.app/api?username=deepratna-awale&theme=github_dark&hide_border=true&count_private=true)
 ![](https://github-readme-streak-stats.herokuapp.com/?user=deepratna-awale&theme=github-dark-blue&hide_border=true)
 
 
-## GitHub Trophies
+#### GitHub Trophies
 
 ![](https://trophygithubreadmelang.cybee.dpdns.org/?username=deepratna-awale&theme=darkhub&no-frame=true&no-bg=false&margin-w=4&title=-Reviews)
 
 ---
 
-# You can help me by Donating
+#### You can help me by Donating
 
 | **Support my work** |
 |---------------------|
