@@ -29,18 +29,9 @@
 
 #### whoami
 
-Sr. Software Engineer @Nasdaq.</br>
-Productionizing SOTA AI Agents to catch Fraud and Money Laundering.</br>
-Actively maintaining [Open Wallpaper Engine](https://github.com/deepratna-awale/open-wallpaper-engine-mac) and [Emotica](https://github.com/deepratna-awale/Emotica).</br>
-
-
-#### Reach out to me
-
-<div align="center">
-
-[![Website](https://custom-icon-badges.demolab.com/badge/Website-0d1117?style=flat&logo=globe&logoColor=58a6ff)](https://deepratna-awale.dev) [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0d1117?style=flat&logo=linkedin-white&logoColor=fff)](https://linkedin.com/in/deepratna-awale) [![Discord](https://custom-icon-badges.demolab.com/badge/Discord-0d1117?style=flat&logo=discord&logoColor=5865F2)](https://discord.gg/xhe6TRbjVE) [![Instagram](https://custom-icon-badges.demolab.com/badge/Instagram-0d1117?style=flat&logo=instagram&logoColor=E4405F)](https://instagram.com/_think_deepr)
-
-</div>
+- Sr. Software Engineer @Nasdaq.
+- Productionizing SOTA AI Agents to catch Fraud and Money Laundering.
+- Actively maintaining [Open Wallpaper Engine](https://github.com/deepratna-awale/open-wallpaper-engine-mac) and [Emotica](https://github.com/deepratna-awale/Emotica).
 
 
 #### Skills
@@ -69,7 +60,11 @@ Actively maintaining [Open Wallpaper Engine](https://github.com/deepratna-awale/
 
 ---
 
-#### You can help me by Donating
+<div align="center">
+
+[![Website](https://custom-icon-badges.demolab.com/badge/Website-0d1117?style=flat&logo=globe&logoColor=58a6ff)](https://deepratna-awale.dev) [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0d1117?style=flat&logo=linkedin-white&logoColor=fff)](https://linkedin.com/in/deepratna-awale) [![Discord](https://custom-icon-badges.demolab.com/badge/Discord-0d1117?style=flat&logo=discord&logoColor=5865F2)](https://discord.gg/xhe6TRbjVE) [![Instagram](https://custom-icon-badges.demolab.com/badge/Instagram-0d1117?style=flat&logo=instagram&logoColor=E4405F)](https://instagram.com/_think_deepr)
+
+</div>
 
 | **Support my work** |
 |---------------------|
