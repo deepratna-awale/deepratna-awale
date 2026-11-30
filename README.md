@@ -27,24 +27,23 @@
 
 ---
 
-# 💫 About Me
+# whoami
 
-🏢 Sr. Software Engineer @Nasdaq.</br>
-🌱 Productionizing SOTA AI Agents to catch Fraud and Money Laundering.</br>
-💬 Ask me about LLMs, Diffusion Models, and AGI.</br>
-👓 Actively Maintaining [Open Wallpaper Engine.](https://github.com/deepratna-awale/open-wallpaper-engine-mac)</br>
+Sr. Software Engineer @Nasdaq.</br>
+Productionizing SOTA AI Agents to catch Fraud and Money Laundering.</br>
+Actively maintaining [Open Wallpaper Engine](https://github.com/deepratna-awale/open-wallpaper-engine-mac) and [Emotica](https://github.com/deepratna-awale/Emotica).</br>
 
 
-# 🌐 Socials
+# Reach out to me
 
 <div align="center">
 
-[![Website](https://img.shields.io/badge/Website-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://deepratna-awale.dev) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/deepratna-awale) [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/xhe6TRbjVE) [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/_think_deepr)
+[![Website](https://custom-icon-badges.demolab.com/badge/Website-0d1117?style=flat&logo=globe&logoColor=58a6ff)](https://deepratna-awale.dev) [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0d1117?style=flat&logo=linkedin-white&logoColor=fff)](https://linkedin.com/in/deepratna-awale) [![Discord](https://custom-icon-badges.demolab.com/badge/Discord-0d1117?style=flat&logo=discord&logoColor=5865F2)](https://discord.gg/xhe6TRbjVE) [![Instagram](https://custom-icon-badges.demolab.com/badge/Instagram-0d1117?style=flat&logo=instagram&logoColor=E4405F)](https://instagram.com/_think_deepr)
 
 </div>
 
 
-# 💻 Skills
+# Skills
 
 <div align="center">
 <table>
@@ -58,27 +57,19 @@
 </div>
 
 
-# 📊 GitHub Stats
+# GitHub Stats
 
-![](https://github-readme-stats.vercel.app/api?username=deepratna-awale&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true)
-![](https://github-readme-streak-stats.herokuapp.com/?user=deepratna-awale&theme=github-dark-blue&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=deepratna-awale&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&layout=donut&hide=jupyter%20notebook,html,makefile,css&size_weight=0.5&count_weight=0.5&exclude_repo=OpenOCRCorrectClone)
+![](https://github-readme-stats.vercel.app/api?username=deepratna-awale&theme=github_dark&hide_border=true&count_private=true)
+![](https://github-readme-streak-stats.herokuapp.com/?user=deepratna-awale&theme=github-dark-blue&hide_border=true)
 
 
-## 🏆 GitHub Trophies
+## GitHub Trophies
 
 ![](https://trophygithubreadmelang.cybee.dpdns.org/?username=deepratna-awale&theme=darkhub&no-frame=true&no-bg=false&margin-w=4&title=-Reviews)
 
-## 📄 Research Papers
-
-| **Published Research** |
-|------------------------|
-| **[Theoretical Answer Evaluation System (T.A.E.S)](https://www.academia.edu/81925526/Theoretical_Answer_Evaluation_System_T_A_E_S_)** - A comprehensive system for evaluating theoretical answers |
-| **[Semantic Analysis of Long Answers](https://www.academia.edu/48840919/SEMANTIC_ANALYSIS_OF_LONG_ANSWERS)** - Research on semantic analysis techniques for extended responses |
-
 ---
 
-# 💰 You can help me by Donating
+# You can help me by Donating
 
 | **Support my work** |
 |---------------------|
