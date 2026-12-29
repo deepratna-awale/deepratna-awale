@@ -21,9 +21,9 @@
 #### 📍 St. John's, Newfoundland 
 ---
 
-> 🌤️ Weather: ☁️ 3°C • Overcast • H:4°C • L:0°C • No rain
+> 🌤️ Weather: 🌤️ 0°C • Mainly clear • H:4°C • L:-1°C • 1.4mm rain
 
-> 🕒 Last Updated: 2026-12-28 02:51
+> 🕒 Last Updated: 2026-12-29 02:45
 
 ---
 
